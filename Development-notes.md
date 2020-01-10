@@ -5,6 +5,10 @@ Cache is built using multiple steps:
 By default the file is not retrieved if its age is less than 3 days.
 This file contains already the most important informations related to all the BioConda packages, including the description that is not used for searches from the command line:
 
+* Looping all packages, a package specific JSON is also retrieved. In this case this is skipped if the local version/build matches the one in the `bioconda.json`. An [example](https://raw.githubusercontent.com/quadram-institute-bioscience/biocondor/master/bioconda_cache/n50.json) is provided.
+
+### Examples
+Preview of `bioconda.json`
 ```
 [
     {
@@ -31,4 +35,3 @@ This file contains already the most important informations related to all the Bi
         ]
     },
 ```
-* Looping all packages, a package specific JSON is also retrieved. In this case this is skipped if the local version/build matches the one in the `bioconda.json`. An [example](https://raw.githubusercontent.com/quadram-institute-bioscience/biocondor/master/bioconda_cache/n50.json) is provided.
