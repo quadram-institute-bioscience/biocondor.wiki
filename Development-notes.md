@@ -8,7 +8,8 @@ This file contains already the most important informations related to all the Bi
 * Looping all packages, a package specific JSON is also retrieved. In this case this is skipped if the local version/build matches the one in the `bioconda.json`. An [example](https://raw.githubusercontent.com/quadram-institute-bioscience/biocondor/master/bioconda_cache/n50.json) is provided.
 
 ### Examples
-Preview of `bioconda.json`
+Preview of `bioconda.json`: in total there are **7393** packages (10-01-2020):
+![Distribution of package type](docs/meta-chart.png)
 ```
 [
     {
