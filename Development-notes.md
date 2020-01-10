@@ -8,6 +8,7 @@ This file contains already the most important informations related to all the Bi
 * Looping all packages, a package specific JSON is also retrieved. In this case this is skipped if the local version/build matches the one in the `bioconda.json`. An [example](https://raw.githubusercontent.com/quadram-institute-bioscience/biocondor/master/bioconda_cache/n50.json) is provided.
 
 * If the package has extra information associated, this can be fetched. In particular github.com and bioconductor.org are popular repositories that can be used to retrieve further text (documentation).
+![Common repositories](https://raw.githubusercontent.com/quadram-institute-bioscience/biocondor/master/docs/sources.png)
 
 
 
