@@ -1,7 +1,7 @@
 python3 scripts/get_field.py -k license | head
 A tool to check the values of a specific attribute in BioConda packages (e.g. *licence*):
 
-Example command:
+### Example command
 ```
 python3 scripts/get_field.py -k license | head
 ```
@@ -30,3 +30,9 @@ Output:
 #9	178	GPLv3
 #10	155	MIT + file LICENSE
 ```
+
+### Package name prefixes
+
+Most packages are *bioconductor-*:
+
+![Distribution of package type BioConductor](https://raw.githubusercontent.com/quadram-institute-bioscience/biocondor/master/docs/meta-chart.png)
