@@ -1,5 +1,7 @@
 Welcome to the **BioCondor** wiki!
 
+![BioCondor logo](https://raw.githubusercontent.com/quadram-institute-bioscience/biocondor/master/docs/biocondor-logo.png)
+
 * [Development notes](Development-notes)
 
 
