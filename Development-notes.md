@@ -9,7 +9,7 @@ This file contains already the most important informations related to all the Bi
 
 ### Examples
 Preview of `bioconda.json`: in total there are **7393** packages (10-01-2020):
-![Distribution of package type](https://github.com/quadram-institute-bioscience/biocondor/tree/master/docs/meta-chart.png)
+![Distribution of package type](https://raw.githubusercontent.com/quadram-institute-bioscience/biocondor/master/docs/meta-chart.png)
 
 ```
 [
