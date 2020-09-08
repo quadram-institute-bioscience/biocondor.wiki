@@ -1,7 +1,7 @@
 # Retrieving raw data
 
 Cache is built using multiple steps:
-* Download the [BioConda JSON dataset](https://raw.githubusercontent.com/quadram-institute-bioscience/biocondor/master/bioconda_cache/bioconda.json) using Conda REST APIs. 
+* Download the [BioConda JSON dataset](https://raw.githubusercontent.com/quadram-institute-bioscience/biocondor/master/bioconda_cache/bioconda.json) using Conda REST APIs. I contains the full list of packages as array, a single entry being [like this](Bioconda-entry).
 By default the file is not retrieved if its age is less than 3 days.
 This file contains already the most important informations related to all the BioConda packages, including the description that is not used for searches from the command line:
 
